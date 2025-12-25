@@ -2,7 +2,7 @@
 
 **Hetree** is a fast, modern file manager TUI for your editor (Helix, Neovim, Vim, Kakoune) and terminal. It is built with Go and Bubble Tea, focusing on speed, aesthetics, and seamless integration.
 
-![Hetree Screenshot](https://via.placeholder.com/800x400?text=Hetree+Screenshot)
+![helix_nvim_setup](https://raw.githubusercontent.com/fayaz-modz/hetree/main/docs/images/helix_nvim.png)
 
 ## Features
 
@@ -26,7 +26,7 @@ You can build the project manually using `make`.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/hetree.git
+git clone https://github.com/fayaz-modz/hetree.git
 cd hetree
 
 # Build binary
@@ -66,7 +66,7 @@ hetree [path]
 
 ## Integration
 
-- [Helix](docs/helix_integration.md)
+- [Helix + NVim](docs/helix_integration.md)
 - [Zellij](docs/zellij_integration.md)
 - [Neovim](docs/neovim_integration.md)
 - [Vim](docs/vim_integration.md)
